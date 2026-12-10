@@ -20,6 +20,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/repos', repoRoutes);
 
 app.get('/', (req, res) => res.json({ name: 'SPMDOX', status: 'ok' }));
+app.use(express.static(require('path').join(__dirname, '../frontend')));
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`SPMDOX running on http://localhost:${PORT}`));
