@@ -3,6 +3,8 @@ const session = require('express-session');
 const { initSchema } = require('./db/schema');
 const authRoutes = require('./routes/auth');
 const repoRoutes = require('./routes/repos');
+const gitRoutes = require('./routes/git');
+app.use('/git', gitRoutes);
 
 initSchema();
 
