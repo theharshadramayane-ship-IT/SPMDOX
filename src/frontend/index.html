@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>SPMDOX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>SPMDOX</h1></header>
+  <main>
+    <section id="auth">
+      <input id="username" placeholder="username">
+      <input id="password" type="password" placeholder="password">
+      <button onclick="register()">Register</button>
+      <button onclick="login()">Login</button>
+    </section>
+    <section id="repos">
+      <h2>Your Repositories</h2>
+      <ul id="repo-list"></ul>
+      <input id="repo-name" placeholder="new repo name">
+      <button onclick="createRepo()">Create Repo</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
