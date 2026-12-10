@@ -4,6 +4,8 @@ const { initSchema } = require('./db/schema');
 const authRoutes = require('./routes/auth');
 const repoRoutes = require('./routes/repos');
 const gitRoutes = require('./routes/git');
+const issueRoutes = require('./routes/issues');
+app.use('/api/repos/:repoName/issues', issueRoutes);
 app.use('/git', gitRoutes);
 
 initSchema();
